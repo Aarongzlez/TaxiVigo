@@ -1,0 +1,22 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de compilación / binarios
+*.exe
+*.dll
+*.class
+/build/
+/bin/
+
+# Entornos de desarrollo
+.vscode/
+.idea/
+
+# Archivos de dependencias
+node_modules/
+vendor/
+
+# Archivos temporales
+*.log
+*.tmp
